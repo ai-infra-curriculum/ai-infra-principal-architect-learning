@@ -165,9 +165,7 @@ correct — the systems are the easy part.
 - It is not a tour of enterprise architecture frameworks.
   TOGAF, Zachman, and the AWS/Google/Azure well-architected
   frameworks are tools; this module expects you can pick up
-  a framework and apply it. <!-- needs-research: specific
-  up-to-date framework version citations before adding them
-  directly to this module -->
+  a framework and apply it.
 - It is not AI infrastructure 101. If you do not know what a
   GPU scheduler is, what a model-serving runtime does, or how
   a feature store fits into training and inference, finish
