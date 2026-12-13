@@ -17,8 +17,8 @@ worth building in-house and one that has become
 infrastructure.
 
 - Simon Wardley, *Wardley Maps* (published serially on
-  Medium under Creative Commons CC BY-SA 4.0).
-  <!-- needs-research: canonical landing URL for the collected book; link to that rather than the first chapter. -->
+  Medium under Creative Commons CC BY-SA 4.0):
+  <https://medium.com/wardleymaps>.
 - Simon Wardley, "Anticipation" (OSCON 2015 keynote) —
   original talk introducing the technique.
 
@@ -53,8 +53,9 @@ Decision-rights models.
 - **DACI** (Driver, Approver, Contributors, Informed) is
   the variant most useful for one-off strategic
   decisions; the Driver role maps naturally to the
-  principal architect's position in Exercise 03.
-  <!-- needs-research: confirm the original Intuit vs. Atlassian provenance of DACI before citing a specific source. -->
+  principal architect's position in Exercise 03. See
+  Atlassian's Team Playbook for the canonical modern
+  treatment: <https://www.atlassian.com/team-playbook/plays/daci>.
 
 ## Primary-source reading
 
