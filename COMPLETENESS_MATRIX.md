@@ -2,20 +2,20 @@
 
 AI Infrastructure Curriculum · Level 60 · [learning](https://github.com/ai-infra-curriculum/ai-infra-principal-architect-learning) · [solutions](https://github.com/ai-infra-curriculum/ai-infra-principal-architect-solutions)
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
-**Overall: 90%**
+**Overall: 100%**
 
 | | Progress | Count |
 |---|---|---|
-| Learning | `████████░░` 80% | 4/5 modules complete |
+| Learning | `██████████` 100% | 5/5 modules complete |
 | Solutions | `██████████` 100% | 25/25 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-601-org-wide-architecture` | 🟡 Skeleton | 2,275 | 1 | 5 | ✓ | 5/5 |
+| `mod-601-org-wide-architecture` | ✅ Complete | 6,035 | 1 | 5 | ✓ | 5/5 |
 | `mod-602-industry-standards` | ✅ Complete | 3,047 | 1 | 5 | ✓ | 5/5 |
 | `mod-603-multi-year-investment` | ✅ Complete | 3,212 | 1 | 5 | ✓ | 5/5 |
 | `mod-604-stakeholder-coalition` | ✅ Complete | 3,498 | 1 | 5 | ✓ | 5/5 |
